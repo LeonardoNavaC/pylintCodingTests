@@ -1,0 +1,24 @@
+Number Conversion Results (Binary and Hexadecimal)
+=======================================================
+
+Number: 10.5 -> Binary: 1010, Hex: A
+Number: 20.3 -> Binary: 10100, Hex: 14
+Number: 15.7 -> Binary: 1111, Hex: F
+Number: 20.3 -> Binary: 10100, Hex: 14
+Number: 8.2 -> Binary: 1000, Hex: 8
+Number: 20.3 -> Binary: 10100, Hex: 14
+Number: 12.0 -> Binary: 1100, Hex: C
+Number: 17.5 -> Binary: 10001, Hex: 11
+Number: 22.1 -> Binary: 10110, Hex: 16
+Number: 14.0 -> Binary: 1110, Hex: E
+Number: 20.3 -> Binary: 10100, Hex: 14
+Number: 9.8 -> Binary: 1001, Hex: 9
+Number: 11.2 -> Binary: 1011, Hex: B
+Number: 16.4 -> Binary: 10000, Hex: 10
+Number: 18.0 -> Binary: 10010, Hex: 12
+Number: 13.5 -> Binary: 1101, Hex: D
+Number: 19.2 -> Binary: 10011, Hex: 13
+Number: 21.0 -> Binary: 10101, Hex: 15
+Number: 7.5 -> Binary: 111, Hex: 7
+
+Time elapsed: 0.000089 seconds

@@ -1,0 +1,11 @@
+Descriptive Statistics Results
+========================================
+Count: 19
+
+Mean: 15.673684
+Median: 16.400000
+Mode: 20.300000
+Variance: 21.155623
+Standard Deviation: 4.599524
+
+Time elapsed: 0.000167 seconds
